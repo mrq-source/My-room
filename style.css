@@ -8,6 +8,7 @@ html{
     --honey:#E9B44C;
     --iron:#9B2915;
     --teal:#50A2A7;
+    --bg:#F5F5FA;
 }
 *{
     margin: 0;
@@ -15,10 +16,10 @@ html{
     box-sizing: border-box;
 }
 body{
-      color: #fff;
-      font-family: 'Space Mono', monospace;
-      min-height: 100vh;
-      overflow-x:auto;
+    color: #fff;
+    font-family: 'Space Mono', monospace;
+    min-height: 100vh;
+    overflow-x:auto;
 }
 
 /*------ navigation ------ */
@@ -29,7 +30,8 @@ body{
     display:flex;
     justify-content:space-between;
     align-items:flex-end;
-    position:sticky;
+    position:fixed;
+    top:0;
 }
 .nav-links{
     display:flex;
@@ -41,7 +43,6 @@ body{
     position:fixed;
     top:0;
     width:100%;
-    text-decoration:none;
     background-color:var(--coffee);
     color:var(--iron);
 }
@@ -135,6 +136,15 @@ body{
 #data-input{
     font-size:1.5rem;
     font-style:oblique;
+}
+#button{
+    font-size:1rem;
+    width:7rem;
+    height:3rem;
+    background-color:var(--bg);
+    color:var(--lightcoffee);
+    border:2px solid var(--vanilla);
+    border-radius:15px;
 }
 .c2{
     background-color: var(--honey);
